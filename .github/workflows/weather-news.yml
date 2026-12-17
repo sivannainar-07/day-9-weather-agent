@@ -4,7 +4,7 @@ on:
   schedule:
     # minute hour day month weekday -> 14:38 every day, India time.
     # Off the hour on purpose: GitHub often delays jobs queued at :00.
-    - cron: "8 9 * * *"
+    - cron: "15 9 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
