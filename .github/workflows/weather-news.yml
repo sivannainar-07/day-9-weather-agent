@@ -2,10 +2,9 @@ name: Daily Weather and News Email
 
 on:
   schedule:
-    # minute hour day month weekday -> 07:07 every day, India time.
+    # minute hour day month weekday -> 14:38 every day, India time.
     # Off the hour on purpose: GitHub often delays jobs queued at :00.
-    - cron: "7 7 * * *"
-      timezone: "Asia/Kolkata"
+    - cron: "8 9 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
